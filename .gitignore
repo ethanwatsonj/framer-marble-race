@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.*
+.DS_Store
+xcuserdata/
+*.xcuserstate
+node_modules/
+.next/
+.env
+.env.*
+.DS_Store
+xcuserdata/
+*.xcuserstate
